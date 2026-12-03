@@ -348,6 +348,139 @@ ul{
   border: 1px solid #c9d3de;
 }
 
+
+/* AJUSTES PARA DISPOSITIVOS MÓVILES */
+@media screen and (max-width: 600px) {
+
+    /* Contenedor principal */
+    .div_ppal {
+        width: 100%;
+        margin: 0 auto;
+        padding: 0;
+        border-radius: 0;
+        box-sizing: border-box;
+    }
+
+    /* Tarjetas */
+    .tarjetas {
+        width: 100%;
+        table-layout: auto;
+        border-spacing: 0;
+    }
+
+    .tarjetas tr {
+        display: block;
+        width: 100%;
+    }
+
+    .tarjetas td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Imágenes */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .imagen img,
+    .centrado img,
+    .foto-acordeon {
+        width: 90%;
+        max-width: 250px;
+        height: auto;
+    }
+
+    .banner_principal {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Encabezados */
+    .encabezado {
+        font-size: 19px;
+        padding: 12px 5px;
+    }
+
+    .caja_logo img {
+        width: 65px;
+    }
+
+    header h1,
+    h2,
+    .titulo_inicio {
+        font-size: 23px;
+    }
+
+    .presentacion,
+    .p-cabezote {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    /* Menú de navegación */
+    nav ul {
+        flex-direction: column;
+        width: 90%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    nav ul li {
+        width: 100%;
+    }
+
+    nav ul li a {
+        text-align: center;
+        padding: 12px 8px;
+        box-sizing: border-box;
+    }
+
+    /* Listas de enlaces */
+    body > .div_ppal > ul {
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    body > .div_ppal > ul li a {
+        display: block;
+        padding: 12px;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+
+    /* Textos */
+    .mensaje_inicio {
+        width: 90%;
+        box-sizing: border-box;
+        font-size: 17px;
+    }
+
+    .tarjetas h3 {
+        font-size: 18px;
+    }
+
+    .tarjetas p,
+    .tarjetas a {
+        font-size: 15px;
+    }
+
+    /* Botones anterior y siguiente */
+    .anterior-siguiente {
+        flex-wrap: wrap;
+    }
+
+    /* Pie de página */
+    .pie {
+        font-size: 13px;
+        padding: 12px 8px;
+        overflow-wrap: break-word;
+    }
+}
+
+
 nav ul {
   list-style: none;
     margin: 24px auto;
@@ -450,3 +583,58 @@ nav ul li a:focus {
   background: #12355b;
   color: #fff;
 }
+
+
+/
+    nav ul li {
+        width: 100%;
+    }
+
+    nav ul li a {
+        text-align: center;
+        padding: 12px 8px;
+        box-sizing: border-box;
+    }
+
+    /* Listas de enlaces */
+    body > .div_ppal > ul {
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    body > .div_ppal > ul li a {
+        display: block;
+        padding: 12px;
+        text-align: center;
+        overflow-wrap: break-word;
+    }
+
+    /* Textos */
+    .mensaje_inicio {
+        width: 90%;
+        box-sizing: border-box;
+        font-size: 17px;
+    }
+
+    .tarjetas h3 {
+        font-size: 18px;
+    }
+
+    .tarjetas p,
+    .tarjetas a {
+        font-size: 15px;
+    }
+
+    /* Botones anterior y siguiente */
+    .anterior-siguiente {
+        flex-wrap: wrap;
+    }
+
+    /* Pie de página */
+    .pie {
+        font-size: 13px;
+        padding: 12px 8px;
+        overflow-wrap: break-word;
+    }
+    
+
